@@ -1,0 +1,186 @@
+body {
+    position: relative;
+    background-image: url(../css-task2/images/zgeTuV.jpg);
+    background-size: cover;
+    position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+
+}
+
+.body::before {
+position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url('../css-task2/images/netflix-logo.avif');
+  background-size: cover;
+  opacity: 0.8; /* Change this value (0.0 to 1.0) */
+  z-index: -1; /* Keeps it behind the content */
+}
+
+
+.header {
+
+    position: sticky;
+}
+
+.nav img {
+
+    border-radius: 25%;
+}
+
+
+.nav select {
+
+    background-color: brown;
+    border-radius: 5px;
+    padding: 10px;
+    width: 110px;
+    float: right;
+    margin-top: 25px;
+    margin-right: 80px;
+    color: antiquewhite;
+    font-weight: bolder;
+}
+
+
+.nav button {
+    float: right;
+    margin-right: 10px;
+     border-radius: 5px;
+    padding: 10px;
+    width: 85px;
+    background-color: red;
+    margin-top: 25px;
+    color: antiquewhite;
+    font-weight: bolder;
+
+}
+
+
+
+
+
+.sec1 {
+margin-left: 400px;
+    color: antiquewhite;
+    justify-content: center;
+}
+
+.sec1 h1{
+    font-size: 90px;
+
+}
+
+.sec1 h3 {
+    font-weight: bolder;
+}
+
+.sec1 input {
+    width: 350px;
+    height: 50px;
+    border: solid rebeccapurple;
+    border-radius: 5px;
+    background-color: darkgrey;
+
+}
+
+.sec1 button {
+    background-color: red;
+    color: antiquewhite;
+    width: 180px;
+    height: 50px;
+    font-size: 20px;
+    font-weight:bolder;
+}
+
+.cards{
+   margin: 20px;
+    width: 23%;
+    height: 300px;
+background: #3F5EFB;
+background: linear-gradient(90deg, rgba(63, 94, 251, 1) 15%, rgba(252, 70, 107, 1) 100%);    font-size:medium;
+border: solid blueviolet;
+border-radius: 15px;
+color: antiquewhite;
+}
+
+.fa-solid  {
+
+    size: 500px;
+}
+
+.fa-tv {
+    font-size: 70px;
+    float: right;
+}
+
+.fa-circle-arrow-down{
+    font-size: 70px;
+    float: right;
+}
+
+.fa-binoculars{
+    font-size: 70px;
+    float: right;
+}
+
+.fa-face-smile-beam{
+    font-size: 70px;
+    float: right;
+}
+ h2{
+    color: antiquewhite;
+}
+
+.sec2{
+    display: flex;
+    margin: 25px;
+}
+
+
+#l1 {
+    color: antiquewhite;
+   margin-left: 400px;
+    font-weight: 600;
+    font-size: large;
+}
+
+.input-last {
+
+    width: 500px;
+    height: 40px;
+    margin-left: 380px;
+    background-color: cadetblue;
+    border-radius: 8px;
+}
+
+.b2 {
+padding: 5px;
+background-color: crimson;
+color: antiquewhite;
+width: 200px;
+height: 45px;
+font-size: large;
+font-weight: 800;
+border-radius: 5px;
+}
+
+.sec4 {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+
+}
+
+.sec4 .footer-div a {
+
+    color: antiquewhite;
+}
+
+
+.footer-div a:hover {
+    color: chartreuse;
+}
